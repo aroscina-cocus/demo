@@ -1,0 +1,51 @@
+teilnehmer_id,altersgruppe,geraet,kaufhaeufigkeit,warenkorb_abgebrochen,abbruchgrund,zufriedenheit,retoure_letzte_6m
+1,25-34,Smartphone,monatlich,ja,Versandkosten,3,1
+2,18-24,Smartphone,woechentlich,ja,Versandkosten,2,2
+3,35-44,Desktop,monatlich,nein,,5,0
+4,25-34,Desktop,selten,ja,Lieferzeit,3,0
+5,18-24,Smartphone,woechentlich,ja,Zahlungsart fehlte,2,3
+6,45-54,Desktop,monatlich,nein,,4,0
+7,25-34,Tablet,monatlich,ja,Versandkosten,3,1
+8,18-24,Smartphone,woechentlich,ja,Registrierung noetig,1,2
+9,35-44,Desktop,selten,nein,,4,0
+10,25-34,Smartphone,monatlich,ja,Lieferzeit,3,1
+11,55+,Desktop,selten,nein,,5,0
+12,18-24,Smartphone,woechentlich,ja,Versandkosten,2,2
+13,25-34,Desktop,monatlich,nein,,4,1
+14,35-44,Smartphone,monatlich,ja,Zahlungsart fehlte,3,0
+15,18-24,Smartphone,woechentlich,ja,Registrierung noetig,2,1
+16,45-54,Desktop,selten,nein,,4,0
+17,25-34,Tablet,monatlich,ja,Lieferzeit,3,2
+18,35-44,Desktop,monatlich,nein,,5,0
+19,18-24,Smartphone,woechentlich,ja,Versandkosten,1,3
+20,25-34,Smartphone,monatlich,ja,Versandkosten,2,1
+21,55+,Desktop,selten,nein,,4,0
+22,35-44,Tablet,selten,ja,Lieferzeit,3,0
+23,25-34,Desktop,monatlich,nein,,5,1
+24,18-24,Smartphone,woechentlich,ja,Registrierung noetig,2,2
+25,45-54,Desktop,monatlich,nein,,4,0
+26,25-34,Smartphone,monatlich,ja,Zahlungsart fehlte,3,1
+27,35-44,Desktop,selten,nein,,4,0
+28,18-24,Smartphone,woechentlich,ja,Versandkosten,2,2
+29,25-34,Tablet,monatlich,ja,Lieferzeit,3,1
+30,55+,Desktop,selten,nein,,5,0
+31,35-44,Smartphone,monatlich,ja,Versandkosten,3,0
+32,25-34,Desktop,monatlich,nein,,4,1
+33,18-24,Smartphone,woechentlich,ja,Registrierung noetig,1,2
+34,45-54,Desktop,selten,nein,,4,0
+35,25-34,Smartphone,monatlich,ja,Versandkosten,2,1
+36,35-44,Tablet,monatlich,ja,Zahlungsart fehlte,3,0
+37,18-24,Smartphone,woechentlich,ja,Lieferzeit,2,3
+38,25-34,Desktop,monatlich,nein,,5,0
+39,55+,Desktop,selten,nein,,4,0
+40,35-44,Smartphone,selten,ja,Versandkosten,3,1
+41,25-34,Smartphone,woechentlich,ja,Versandkosten,2,2
+42,18-24,Smartphone,monatlich,ja,Registrierung noetig,2,1
+43,45-54,Tablet,selten,nein,,4,0
+44,25-34,Desktop,monatlich,nein,,5,1
+45,35-44,Smartphone,monatlich,ja,Lieferzeit,3,0
+46,18-24,Smartphone,woechentlich,ja,Versandkosten,1,2
+47,55+,Desktop,selten,nein,,4,0
+48,25-34,Tablet,monatlich,ja,Zahlungsart fehlte,3,1
+49,35-44,Desktop,monatlich,nein,,5,0
+50,18-24,Smartphone,woechentlich,ja,Versandkosten,2,3
